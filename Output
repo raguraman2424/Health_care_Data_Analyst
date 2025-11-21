@@ -1,0 +1,34 @@
+Output Dataset
+
+1. Patient Demographics
+
+   Metric	            Detail	                       Value
+Total Patients   Records analyzed           8,000
+Gender Skew      Male vs. Female            Male (5,206) > Female (2,794)
+Age Group Max    Highest patient count      21-40 years (1,646 patients)
+
+2. Disease Prevalence
+
+Disease            Total Cases                Percentage
+Malaria             1,193                        15%
+Asthma               966                         12%
+Tuberculosis         864                         11%
+Top 5 Total      Malaria, Asthma, TB,
+                  Diabetes, Cancer           4,408 cases
+
+3. Treatment Outcomes
+
+Outcome            Rate         Total Count
+Recovered          85.24%         6,819
+Deceased           5.24%           419
+Under Treatment    9.53%           762
+
+Primary Causes of Death	              Frequency
+1st	                             Multiple Organ Failure
+2nd	                             Respiratory Failure
+3rd	                             Cardiac Arrest
+
+
+
+
+
